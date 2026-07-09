@@ -1,17 +1,40 @@
-## About Me
 
-I'm a Data Science undergraduate at the University of the Punjab and a full-stack developer.
+## 🛈 About me
 
-I started as a Virtual Assistant working in SEO, market analysis, and product sourcing. 
-That taught me how businesses actually grow. Now I’m building the technical tools to do it myself.
+```
+Hi there! It's Ahmad 👋 I'm a Data Science Student & Full-Stack Developer @ University of the Punjab.
 
-I’m interested in taking ideas from concept to product - handling the data, the backend logic, 
-the frontend UX, and the strategy behind it.
+🚀 I’m all about turning raw ideas into functional, scalable products. My journey started
+in business ops as a Virtual Assistant doing SEO, market analysis, and product sourcing.
+Now I build the tech behind it.
 
-**Currently learning**: React, scalable web architecture, and applied data analytics  
-**Tech**: Python, C++, JavaScript, React, Web Development  
+👨‍💻 On the engineering side, I’m deep in Python, C++, JavaScript, and React. I love taking
+something from backend logic → clean frontend UX → and actually shipping it.
 
-Outside of coursework, I’m in a constant "learning sprint" - picking up new frameworks, 
-deconstructing how products work, and shipping small projects.
+🛠️ My toolkit: Python | C++ | JavaScript | React | Web Development | SEO | Market Analysis
+I’m in constant "learning sprint" mode — always picking up new frameworks and deconstructing
+how products work.
 
-Let’s connect if you’re working on anything with data, web apps, or growth tools.
+🧠 What makes me different: I speak 3 languages — Developer, Data Scientist, and Founder. 
+I don’t just build features. I think about the user, the data, and the business impact.
+
+Let’s connect and build things that actually solve real-world problems! 🌟
+```
+
+## 🔗 Links
+
+```bash
+> Connect with me:
+> instagram  -> @vent_otorite
+> linkedin   -> https://www.linkedin.com/in/vent-otorite/
+> email      -> ahmadmaqbool.professional@gmail.com
+> WhatsApp   -> +92 337 0180307
+```
+<p>
+  <a href="mailto:ahmadmaqbool.professional@gmail.com">
+    <img src="https://cdn-icons-png.flaticon.com/128/5968/5968534.png" width="30" height="30" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/vent-otorite/" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/128/3536/3536505.png" width="30" height="30" alt="LinkedIn" />
+  </a>
+</p>
